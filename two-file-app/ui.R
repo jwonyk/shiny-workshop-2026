@@ -44,7 +44,7 @@ ui <- navbarPage(
                           ), # END channel type pickerInput
                           
                           # section checkboxGroupButton ----
-                          checkboxGroupButtons(inputId = "section_iput",
+                          checkboxGroupButtons(inputId = "section_input",
                                                label = "Select a sampling section(s):",
                                                choices = c("clear cut forest",
                                                            "old growth forest"),
@@ -63,7 +63,8 @@ ui <- navbarPage(
                         # trout mainPanel ----
                         mainPanel(
                           
-                          plotOutput(outputId = "trout_scatterplot_output")
+                          plotOutput(outputId = "trout_scatterplot_output") %>% 
+                            withSpinner(color = "lightgreen", type = 5, size = 2)
                           
                         ) # END trout mainPanel
                         
@@ -101,7 +102,8 @@ ui <- navbarPage(
                         # penguin mainPanel ----
                         mainPanel(
                           
-                          plotOutput(outputId = "flipper_length_histogram_output")
+                          plotOutput(outputId = "flipper_length_histogram_output") %>% 
+                            withSpinner(color = "lightgreen", type = 5, size = 2)
                           
                         ) # END penguin mainPanel
                         
