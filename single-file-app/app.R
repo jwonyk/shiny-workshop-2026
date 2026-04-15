@@ -1,9 +1,16 @@
 # ---- load pkgs ----
 library(shiny)
 library(palmerpenguins)
+library(DT)
+library(bslib)
 
 # ---- user interface ----
 ui <- fluidPage(
+  
+  theme = bs_theme(bg = "lightpink",
+                   fg = "blue",
+                   primary = "orange",
+                   base_font = font_google("Pacifico")),
   
   # app title ----
   tags$h1("My App Title"),

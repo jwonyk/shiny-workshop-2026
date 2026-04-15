@@ -1,5 +1,7 @@
 ui <- navbarPage(
   
+  theme = "app-fresh-theme.css", 
+  
   title = "LTER Animal Data Explorer",
   
   # (Page 1) intro tabPanel ----
